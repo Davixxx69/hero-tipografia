@@ -18,7 +18,8 @@ body {
     padding: 7rem 1rem;
 }
 
-.tag {
+.tag-lancamento {
+    display: inline-block;
     background-color: #261c3e;
     color: #a78bfa;
     font-size: 0.8rem;
@@ -37,6 +38,7 @@ h1 {
 }
 
 h1 span {
+    display: inline;
     color: #a78bfa;
 }
 
@@ -51,21 +53,33 @@ h1 span {
     margin-top: 2.5rem;
 }
 
-.btn {
-    display: inline-block;
+.btn-principal {
+    display: block;
+    width: 100%;
     background-color: #a78bfa;
     color: #0e101a;
-    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+
+.btn-secundario {
+    display: inline-block;
+    color: white;
     font-weight: 600;
     text-decoration: none;
     padding: 0.9rem 1.8rem;
+    border: 1px solid #41414e;
     border-radius: 0.5rem;
-    margin: 0.3rem;
-    border: 1px solid #a78bfa;
+    margin: 1rem 0.3rem;
 }
 
-.secundario {
-    background-color: transparent;
-    color: white;
-    border: 1px solid #41414e;
+.aviso-oculto {
+    display: none;
+    background-color: #261c3e;
+    color: #a78bfa;
+    padding: 1rem;
+    margin-top: 1rem;
+    border-radius: 0.5rem;
 }
